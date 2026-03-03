@@ -14,8 +14,8 @@ const Hero = () => {
   };
 
   return (
-    <section className="relative flex flex-col items-center max-md:px-2 bg-black text-white text-sm pb-28 pt-8 bg-[url('https://raw.githubusercontent.com/prebuiltui/prebuiltui/main/assets/hero/green-gradient-bg.svg')] bg-top bg-no-repeat">
-      <nav className="flex items-center border mx-4 w-full max-w-4xl justify-between border-slate-700 px-4 py-2.5 rounded-full text-white">
+    <section className="relative flex flex-col items-center px-2 sm:px-4 bg-black text-white text-sm pb-20 md:pb-24 lg:pb-28 pt-5 sm:pt-7 md:pt-8 bg-[url('https://raw.githubusercontent.com/prebuiltui/prebuiltui/main/assets/hero/green-gradient-bg.svg')] bg-top bg-no-repeat">
+      <nav className="flex items-center border w-full max-w-4xl justify-between border-slate-700 px-3 sm:px-4 py-2.5 rounded-full text-white">
         <a href="/" className="flex items-center">
           <img src={logo} alt="Logo" className="h-10 w-auto pb-1" />
         </a>
@@ -90,7 +90,7 @@ const Hero = () => {
         </div>
       </nav>
 
-      <div className="flex flex-wrap items-center justify-center p-1.5 mt-24 rounded-full border border-green-900 bg-green-700/15 text-xs">
+      <div className="flex flex-wrap items-center justify-center p-1.5 mt-14 sm:mt-18 md:mt-24 rounded-full border border-green-900 bg-green-700/15 text-xs">
         <div className="flex items-center">
           <img
             className="size-7 rounded-full border-[3px] border-white"
@@ -111,7 +111,7 @@ const Hero = () => {
         <p className="-translate-x-2">Trusted by 1M+ job seekers</p>
       </div>
 
-      <h1 className="text-4xl md:text-6xl text-center font-semibold max-w-4xl mt-5 bg-linear-to-r from-white to-[#748298] text-transparent bg-clip-text">
+      <h1 className="text-3xl sm:text-4xl md:text-6xl text-center font-semibold max-w-4xl mt-5 px-2 bg-linear-to-r from-white to-[#748298] text-transparent bg-clip-text">
         Land your dream job with AI-powered Resume
       </h1>
       <p className="text-slate-300 md:text-base max-md:px-2 text-center max-w-2xl mt-3">
@@ -119,14 +119,14 @@ const Hero = () => {
         assistance.
       </p>
 
-      <div className="flex items-center gap-2 mt-8 text-sm">
+      <div className="flex flex-col sm:flex-row items-center gap-2 mt-8 text-sm w-full sm:w-auto px-2 sm:px-0">
         <Link
           to="/app"
-          className="px-6 py-2.5 bg-green-600 hover:bg-green-700 transition rounded-full"
+          className="px-6 py-2.5 bg-green-600 hover:bg-green-700 transition rounded-full w-full sm:w-auto text-center"
         >
           Build my resume
         </Link>
-        <button className="flex items-center gap-2 bg-white/10 border border-white/15 rounded-full px-6 py-2.5">
+        <button className="flex items-center justify-center gap-2 bg-white/10 border border-white/15 rounded-full px-6 py-2.5 w-full sm:w-auto">
           <span>See templates</span>
           <svg
             className="mt-0.5"
@@ -147,7 +147,7 @@ const Hero = () => {
         </button>
       </div>
 
-      <div className="flex flex-wrap items-center justify-center gap-14 mt-14 max-md:px-2">
+      <div className="flex flex-wrap items-center justify-center gap-8 sm:gap-10 md:gap-14 mt-12 sm:mt-14 max-md:px-2">
         {/* Logos */}
         <svg
           width="117"
