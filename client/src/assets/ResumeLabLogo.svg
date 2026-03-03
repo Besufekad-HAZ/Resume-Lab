@@ -1,0 +1,22 @@
+<svg width="180" height="40" viewBox="0 0 180 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="180" height="40" rx="12" fill="url(#grad)"/>
+  <text
+    x="90"
+    y="23"
+    text-anchor="middle"
+    dominant-baseline="middle"
+    fill="#F7FBFF"
+    font-family="'Manrope', 'Lato', 'Poppins', 'Inter', 'Segoe UI', sans-serif"
+    font-size="20"
+    font-weight="800"
+    letter-spacing="1.4"
+  >
+    ResumeLab
+  </text>
+  <defs>
+    <linearGradient id="grad" x1="0" y1="0" x2="180" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#16A34A"/>
+      <stop offset="1" stop-color="#0EA5E9"/>
+    </linearGradient>
+  </defs>
+</svg>
